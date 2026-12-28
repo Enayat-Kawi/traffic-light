@@ -12,4 +12,8 @@ Red LED on pin 13, yellow on pin 8, green on pin 4, button on pin 2 and GND. Upl
 - How to wire and read a button
 
 ## Demo
-https://github.com/user-attachments/assets/3e745b2b-6bc4-46c5-9925-f75435269fc1
+
+
+https://github.com/user-attachments/assets/45e0c9fc-c420-4891-8a5c-922a6ceac127
+
+
